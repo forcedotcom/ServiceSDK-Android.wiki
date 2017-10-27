@@ -1,0 +1,15 @@
+| Release  | SDK   | KB | Case | Chat  | SOS  | [TokBox SDK](https://tokbox.com/platform) | [Mobile SDK](https://developer.salesforce.com/docs/atlas.en-us.noversion.mobile_sdk.meta/mobile_sdk/intro.htm) |
+| -------- | ----- | --------- | ----- | ----- | ------------| ------ | ------------- | 
+| [Oct 2017](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/210.0.0) (10/25) | 210.0 | 3.0.0 | 3.0.0 | 2.0.0 | 3.0.0 | 2.12.0 | 5.3 |
+| [Sept 2017 r2](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/208.4.0) (9/15) | 208.4 | 2.1.1 | 2.0.0 | 1.1.1 | 2.2.0 | 2.11.0 | 5.1 |
+| [Sept 2017](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/208.3.0) (9/8) | 208.3 | 2.1.1 | 2.0.0 | 1.1.0 | 2.2.0 | 2.11.0 | 5.1 |
+| [Aug 2017](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/208.2.0) (8/15) | 208.2 | 2.1.0 | 2.0.0 | 1.1.0 | 2.2.0 | 2.11.0 | 5.1 |
+| [July 2017](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/208.1.0) (7/31) | 208.1 | 2.1.0 | 2.0.0 | 1.1.0 | 2.1.2 | 2.11.0 | 5.1 |
+| [June 2017](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/208.0.0) (6/8) | 208.0 | 2.0.0 | 2.0.0 | 1.1.0 | 2.1.2 | 2.11.0 | 5.1 |
+| [Feb 2017](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/206.0.0) (2/9) | 206.0 | 1.0.0 | 1.0.0 | 1.0.0 | 2.1.1 | 2.9.1 | 5.0 |
+
+* SDK = Snap-ins SDK version number
+* KB = Knowledge feature version number
+* Case = Case Management feature version number
+* Chat = Live Agent Chat feature version number
+* SOS = SOS feature version number
