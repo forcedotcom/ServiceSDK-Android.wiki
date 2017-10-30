@@ -1,5 +1,3 @@
-# Snap-Ins SDK for Android Wiki
-
 Welcome to the Snap-ins SDK for Android wiki! Use the sidebar to navigate this wiki.
 
 ## Other Links
