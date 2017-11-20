@@ -1,3 +1,5 @@
+# Upgrade Instructions for the October 2017 Release 
+
 ## Upgrading Live Agent Chat
 
 In the October 2017 release, we've changed how you set up your pre-chat fields so that you can more easily map fields in your app to fields in your org. We've removed the `PreChat` class in favor of `PreChatField` and `PrechatEntity`. See [Show Pre-Chat Fields to Users](https://developer.salesforce.com/docs/atlas.en-us.service_sdk_android.meta/service_sdk_android/android_chat_prechat_fields.htm) for detailed info. 
