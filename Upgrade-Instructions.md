@@ -1,4 +1,4 @@
-# Upgrade Instructions for the October 2017 Release 
+# October 2017 Release 
 
 ## Upgrading Live Agent Chat
 
