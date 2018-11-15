@@ -2,6 +2,7 @@ Version release history for Snap-ins for Android:
 
 | Release  | SDK   | KB | Case | Chat  | SOS  | [TokBox SDK](https://tokbox.com/platform) | [Mobile SDK](https://developer.salesforce.com/docs/atlas.en-us.noversion.mobile_sdk.meta/mobile_sdk/intro.htm) |
 | -------- | ----- | --------- | ----- | ----- | ------------| ------ | ------------- | 
+| [Nov 2018 (R2)](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/216.0.1) (11/15) | 216.0.2 ([Docs](https://developer.salesforce.com/docs/atlas.en-us.service_sdk_android.meta/service_sdk_android/servicesdk_android_dev_guide.htm)) | 4.2.1 | 4.1.3 | 3.2.0 | 4.0.3 | 2.14.0 | N/A |
 | [Nov 2018](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/216.0.1) (11/5) | 216.0.1 ([Docs](https://developer.salesforce.com/docs/atlas.en-us.service_sdk_android.meta/service_sdk_android/servicesdk_android_dev_guide.htm)) | 4.2.0 | 4.1.3 | 3.2.0 | 4.0.3 | 2.14.0 | N/A |
 | [Oct 2018](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/216.0.0) (10/17) | 216.0.0 ([Docs](https://developer.salesforce.com/docs/atlas.en-us.service_sdk_android.meta/service_sdk_android/servicesdk_android_dev_guide.htm)) | 4.2.0 | 4.1.2 | 3.2.0 | 4.0.3 | 2.14.0 | N/A |
 | [Sept 2018](https://github.com/forcedotcom/ServiceSDK-Android/releases/tag/214.0.2) (9/11) | 214.0.2 ([Docs](https://resources.docs.salesforce.com/servicesdk/214/0/en-us/pdf/service_sdk_android.pdf)) | 4.1.0 | 4.1.1 | 3.1.0 | 4.0.2 | 2.14.0 | N/A |
