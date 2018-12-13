@@ -1,8 +1,4 @@
-## Latest SDK Version
-
-`216.0.2`
-
-For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-Android/releases).
+Latest SDK version number: `216.0.2`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-Android/releases).
 
 ## Download and Install the SDK
 
