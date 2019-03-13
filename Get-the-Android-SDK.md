@@ -1,4 +1,4 @@
-Latest SDK version number: `216.0.3`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-Android/releases).
+Latest SDK version number: `218.0.0`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-Android/releases).
 
 ![Snap-ins banner](http://forcedotcom.github.io/ServiceSDK-iOS/images/SnapinsMobileBanner.png)
 
